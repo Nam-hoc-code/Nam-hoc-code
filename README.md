@@ -1,6 +1,6 @@
 # Hi there, I'm Nam 👋
 
-I'm a third-year IT student at Da Nang College, focused on backend development with Java, Spring Boot, REST APIs, and MySQL. I'm currently looking for a Software Developer internship and building practical web applications.
+I'm a third-year IT student at PNV and Da Nang College, focused on backend development with Java, Spring Boot, REST APIs, and MySQL. I'm currently looking for a Software Developer internship and building practical web applications.
 
 ## Featured projects
 
